@@ -1,5 +1,6 @@
 # Azerbaijani Sentiment Analysis with Word2Vec and FastText
-### **Azerbaijani sentiment analysis and word embedding project using advanced text preprocessing, domain-aware normalization, Word2Vec, and FastText.**
+
+A natural language processing project for Azerbaijani sentiment analysis and word embedding, featuring language-aware text preprocessing, domain-specific normalization, and a comparison between Word2Vec and FastText.
 
 ---
 
