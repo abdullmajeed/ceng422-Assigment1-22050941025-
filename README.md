@@ -1,5 +1,5 @@
-# CENG442 – Assignment 1  
-### **Sentiment Analysis on Azerbaijani Texts using Word2Vec & FastText**
+# Azerbaijani Sentiment Analysis with Word2Vec and FastText
+### **Azerbaijani sentiment analysis and word embedding project using advanced text preprocessing, domain-aware normalization, Word2Vec, and FastText.**
 
 ---
 
@@ -267,7 +267,7 @@ Outputs:
 
 ## 8️⃣ Conclusions
 
-This assignment successfully demonstrated the complete **Azerbaijani sentiment analysis pipeline**, covering data cleaning, domain detection, corpus construction, and embedding training with **Word2Vec** and **FastText**.
+This project successfully demonstrated the complete **Azerbaijani sentiment analysis pipeline**, covering data cleaning, domain detection, corpus construction, and embedding training with **Word2Vec** and **FastText**.
 
 - The preprocessing pipeline effectively normalized noisy Azerbaijani text, handled negations, emojis, hashtags, and domain-specific patterns.  
 - The domain-aware corpus (`corpus_all.txt`) enabled richer contextual learning across *news*, *social*, and *review* text types.  
